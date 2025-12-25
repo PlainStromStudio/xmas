@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Merry Christmas</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Shantell+Sans:ital,wght@0,300..800;1,300..800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="shortcut icon" href="ctree.png" type="image/x-icon" />
+  </head>
+  <body>
+    <audio id="bgMusic" loop>
+      <source
+        src="Joy To The World (Joyful, Joyful) [Live From The Chosen].mp3"
+        type="audio/mpeg"
+      />
+    </audio>
+    <div id="cont">
+      <div
+        class="layer"
+        data-speed-x="0"
+        data-speed-y="0.2"
+        style="
+          top: 60%;
+          width: 100%;
+          height: 100%;
+          display: flex;
+          justify-content: center;
+          align-items: center;
+        "
+      >
+        <div class="el" style="position: absolute; top: 55%"></div>
+        <img
+          src="mang.png"
+          width="300vw"
+          height="300vw"
+          style="filter: brightness(0%); position: absolute"
+        />
+        <div
+          style="box-shadow: 0 0 2vw 2vw rgb(255, 255, 255); position: absolute"
+        ></div>
+        <img
+          src="fam.png"
+          width="150vw"
+          style="filter: brightness(0%); position: absolute"
+        />
+      </div>
+
+      <div
+        class="layer"
+        data-speed-x="0"
+        data-speed-y="0"
+        style="
+          top: 60%;
+          width: 100%;
+          height: 100%;
+          display: flex;
+          justify-content: center;
+          align-items: center;
+        "
+      >
+        <img
+          id="star"
+          src="star.png"
+          width="150vw"
+          style="filter: brightness(1000%); position: absolute; top: 2%"
+        />
+      </div>
+
+      <h2 style="top: 30%;">Merry Christmas</h2>
+      <h2 style="top: 80%;">From Jesson</h2>
+      <div class="snow"></div>
+    </div>
+    <div
+      style="
+        background-color: black;
+        width: 100%;
+        height: 100%;
+        position: absolute;
+        top: 0;
+        left: 0;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+      "
+      id="trans"
+    >
+      <button id="animateBtn" onclick="playMusic()" style="all: unset">
+        <a id="play-video" class="video-play-button" href="#">
+          <span></span>
+        </a>
+      </button>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
